@@ -117,5 +117,5 @@ Volume - Historical Data
 
 ## 👩‍💻 Author
 
-**Varsha Venkat**\
+**Team Technova**\
 B.Tech -- Computer Science Engineering
